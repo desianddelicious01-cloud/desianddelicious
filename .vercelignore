@@ -1,0 +1,10 @@
+# Local development server & runtime data (not needed on Vercel)
+server/
+start-server.bat
+data/orders.json
+data/inquiries.json
+README.md
+.git/
+*.tmp*
+.DS_Store
+Thumbs.db
