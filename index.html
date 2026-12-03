@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desi &amp; Delicious | Pure Veg Restaurant, Pizza &amp; Cafe in Law Gate, Phagwara</title>
+  <meta name="description" content="Discover delicious pure vegetarian Indian, Chinese, South Indian, pizza, burger and cafe favourites at Desi &amp; Delicious near Law Gate, LPU, Phagwara. Dine in or order for home delivery." />
+  <meta name="theme-color" content="#061A2B" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="Desi &amp; Delicious – D&amp;D Restaurant, Pizza &amp; Cafe | 100% Pure Veg" />
+  <meta property="og:description" content="Desi Bhi, Delicious Bhi. Fresh 100% pure vegetarian Indian, Chinese, South Indian, pizzas, burgers &amp; cafe classics near Law Gate, LPU, Phagwara." />
+  <meta property="og:image" content="assets/images/hero-feast.jpg" />
+
+  <!-- Official D&D Favicon -->
+  <link rel="icon" type="image/jpeg" href="assets/images/dd-logo.jpg" />
+  <link rel="apple-touch-icon" href="assets/images/dd-logo.jpg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Restaurant Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Desi & Delicious",
+      "alternateName": "D&D Restaurant, Pizza & Cafe",
+      "description": "100% Pure Vegetarian Restaurant serving Indian, Chinese, Continental, South Indian, Pizza, Burgers & Cafe classics.",
+      "servesCuisine": ["Indian", "Chinese", "Continental", "South Indian", "Pizza", "Cafe"],
+      "priceRange": "₹",
+      "telephone": ["+91-97798-73685", "+91-70870-12344"],
+      "openingHours": "Mo-Su 10:00-23:00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Near Golden Gym, Law Gate, LPU",
+        "addressLocality": "Phagwara",
+        "addressRegion": "Punjab",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://www.instagram.com/desindelicious1/"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <!-- =========================================================
+       STICKY NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-link" aria-label="Desi & Delicious Home">
+        <img src="assets/images/dd-logo.jpg" alt="Desi & Delicious Official D&D Logo" class="dd-logo-badge brand-logo-img" width="48" height="48" />
+        <span class="brand-text">
+          <span class="brand-name">Desi &amp; Delicious</span>
+          <span class="brand-sub"><span class="veg-symbol" aria-hidden="true"></span> 100% Pure Veg</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#menu" class="nav-link">Our Menu</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#location" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="cart-trigger" id="navCartBtn" aria-label="Open your order cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          <span class="cart-badge" id="navCartCount">0</span>
+        </button>
+
+        <a href="#order" class="btn btn-gold nav-order-btn">
+          Order Now
+        </a>
+
+        <button type="button" class="hamburger-btn" id="mobileMenuOpen" aria-label="Open mobile navigation" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Navigation Drawer -->
+  <div class="mobile-nav-backdrop" id="mobileBackdrop" aria-hidden="true"></div>
+  <aside class="mobile-nav-drawer" id="mobileDrawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="mobile-nav-top">
+      <div class="brand-link">
+        <img src="assets/images/dd-logo.jpg" alt="D&D Logo" class="dd-logo-badge brand-logo-img" width="44" height="44" />
+        <span class="brand-text">
+          <span class="brand-name">Desi &amp; Delicious</span>
+          <span class="brand-sub">Desi Bhi, Delicious Bhi</span>
+        </span>
+      </div>
+      <button type="button" class="hamburger-btn" id="mobileMenuClose" aria-label="Close mobile navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+
+    <ul class="mobile-nav-links">
+      <li><a href="#home" class="mobile-nav-item">Home <span>&rarr;</span></a></li>
+      <li><a href="#about" class="mobile-nav-item">About Us <span>&rarr;</span></a></li>
+      <li><a href="#cravings" class="mobile-nav-item">Cravings Explorer <span>&rarr;</span></a></li>
+      <li><a href="#menu" class="mobile-nav-item">Our Menu <span>&rarr;</span></a></li>
+      <li><a href="#specials" class="mobile-nav-item">Special Dishes <span>&rarr;</span></a></li>
+      <li><a href="#gallery" class="mobile-nav-item">Food Gallery <span>&rarr;</span></a></li>
+      <li><a href="#location" class="mobile-nav-item">Contact &amp; Location <span>&rarr;</span></a></li>
+    </ul>
+
+    <div class="mobile-nav-footer">
+      <a href="#order" class="btn btn-gold mobile-nav-item" style="width: 100%;">Order Now</a>
+      <a href="tel:9779873685" class="btn btn-outline-navy" style="width: 100%;">Call: 97798-73685</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- =========================================================
+         1. HERO SECTION
+         ========================================================= -->
+    <section class="hero" id="home">
+      <div class="hero-bg-ring hero-bg-ring--1" aria-hidden="true"></div>
+      <div class="hero-bg-ring hero-bg-ring--2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badges hero-animate">
+            <span class="pure-veg-pill">
+              <span class="veg-symbol" aria-hidden="true"></span>
+              100% PURE VEGETARIAN
+            </span>
+            <span class="tagline-pill">Desi Bhi, Delicious Bhi.</span>
+          </div>
+
+          <h1 class="hero-title hero-animate hero-animate-delay-1">
+            Good Food.<br />
+            Great Taste.<br />
+            <span class="gold-highlight">Pure Desi Love.</span>
+          </h1>
+
+          <p class="hero-desc hero-animate hero-animate-delay-2">
+            From comforting Indian favourites to cheesy pizzas, sizzling Chinese delights and delicious cafe classics — discover something special at Desi &amp; Delicious.
+          </p>
+
+          <div class="hero-ctas hero-animate hero-animate-delay-3">
+            <a href="#menu" class="btn btn-gold">
+              Explore Our Menu
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#order" class="btn btn-navy">
+              Order Now
+            </a>
+          </div>
+
+          <div class="hero-trust hero-animate hero-animate-delay-3">
+            <span class="hero-trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D99A00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
+              Fresh Food
+            </span>
+            <span class="hero-trust-dot" aria-hidden="true">|</span>
+            <span class="hero-trust-item">
+              <span class="veg-symbol" aria-hidden="true"></span>
+              100% Pure Veg
+            </span>
+            <span class="hero-trust-dot" aria-hidden="true">|</span>
+            <span class="hero-trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D99A00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              Made With Love
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-animate hero-animate-delay-2">
+          <div class="hero-float-decor hero-float-decor--1" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 11h.01"/><path d="M11 15h.01"/><path d="M16 16h.01"/><path d="m2 16 20 6-6-20A20 20 0 0 0 2 16"/><path d="M5.71 17.11a17.04 17.04 0 0 1 11.4-11.4"/></svg>
+          </div>
+          <div class="hero-float-decor hero-float-decor--2" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="m5 10 7-7 7 7"/></svg>
+          </div>
+
+          <div class="hero-logo-crest">
+            <img src="assets/images/dd-logo.jpg" alt="D&D Official Emblem" class="dd-logo-badge" width="44" height="44" />
+            <div class="hero-logo-crest-text">
+              <span class="hero-logo-crest-title">D&amp;D Kitchen</span>
+              <span class="hero-logo-crest-sub">Pizza • Cafe • Dining</span>
+            </div>
+          </div>
+
+          <div class="hero-frame" id="heroCarousel">
+            <div class="hero-frame-inner">
+              <div class="hero-slides" id="heroSlides"></div>
+              <button type="button" class="hero-slide-nav hero-slide-prev" id="heroPrevBtn" aria-label="Previous dish highlight">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button type="button" class="hero-slide-nav hero-slide-next" id="heroNextBtn" aria-label="Next dish highlight">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+              <div class="hero-slide-overlay" id="heroSlideOverlay"></div>
+            </div>
+          </div>
+
+          <div class="hero-slide-dots" id="heroSlideDots" role="tablist" aria-label="Featured dishes"></div>
+
+          <div class="hero-delivery-chip">
+            <div class="hero-delivery-chip-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+            </div>
+            <div>
+              <strong>Free Delivery Above ₹150</strong>
+              <span>Law Gate, LPU &bull; 10 AM – 11 PM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. ABOUT DESI & DELICIOUS
+         ========================================================= -->
+    <section class="section section--cream" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-photo about-photo--hero">
+            <img src="assets/images/cat-breakfast.jpg" alt="Stuffed Aloo and Paneer Paratha with Chana Bhatura at Desi & Delicious" width="800" height="597" />
+          </div>
+          <div class="about-photo">
+            <img src="assets/images/dish-dosa-brass.jpg" alt="Golden crispy Masala Dosa with sambar and fresh chutneys" width="680" height="510" />
+          </div>
+          <div class="about-photo">
+            <img src="assets/images/dish-pizza-overhead.jpg" alt="Freshly baked cheesy vegetarian pizza at Desi & Delicious" width="680" height="504" />
+          </div>
+          <div class="about-hours-badge">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F5B91B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Open Daily: 10:00 AM – 11:00 PM
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <div class="section-header section-header--left">
+            <span class="eyebrow">Our Story</span>
+            <h2 class="section-title">A Little Desi. A Lot Delicious.</h2>
+            <div class="gold-rule"></div>
+          </div>
+
+          <p>
+            Welcome to Desi &amp; Delicious, where great food brings people together. We bring together the comforting flavours of Indian cuisine, the excitement of Chinese delicacies, the goodness of South Indian favourites and the irresistible taste of pizzas, burgers and cafe classics.
+          </p>
+          <p>
+            Whether you are craving a wholesome breakfast, a delicious dosa, cheesy pizza, flavourful noodles or a satisfying burger, there is something waiting for you.
+          </p>
+          <p>
+            At Desi &amp; Delicious, every meal is an opportunity to enjoy something delicious.
+          </p>
+
+          <div class="about-cards">
+            <article class="about-card">
+              <div class="about-card-icon" aria-hidden="true">
+                <span class="veg-symbol"></span>
+              </div>
+              <div>
+                <h3>100% Pure Vegetarian</h3>
+                <p>Dedicated vegetarian kitchen prepared with fresh ingredients.</p>
+              </div>
+            </article>
+
+            <article class="about-card">
+              <div class="about-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+              </div>
+              <div>
+                <h3>A Variety of Cuisines</h3>
+                <p>Indian, Chinese, Continental, South Indian, Pizza &amp; Cafe.</p>
+              </div>
+            </article>
+
+            <article class="about-card">
+              <div class="about-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.4h7.6l-6.2 4.5 2.4 7.4-6.2-4.5-6.2 4.5 2.4-7.4L2 9.4h7.6z"/></svg>
+              </div>
+              <div>
+                <h3>Delicious Food for Every Craving</h3>
+                <p>Morning parathas to late-evening pizzas, burgers and platters.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. INTERACTIVE FOOD EXPLORER ("WHAT ARE YOU CRAVING TODAY?")
+         ========================================================= -->
+    <section class="section section--warm" id="cravings">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Interactive Explorer</span>
+          <h2 class="section-title">What Are You Craving Today?</h2>
+          <div class="gold-rule"></div>
+          <p class="section-subtitle">
+            Tap any craving below to jump straight into that category on our live digital menu.
+          </p>
+        </div>
+
+        <div class="craving-grid" id="cravingGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. EXPLORE OUR MENU (FULL DIGITAL MENU + SEARCH + CART)
+         ========================================================= -->
+    <section class="section section--cream" id="menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">100% Pure Veg Digital Menu</span>
+          <h2 class="section-title">Explore Our Menu</h2>
+          <div class="gold-rule"></div>
+          <p class="section-subtitle">
+            Browse all 11 freshly prepared categories, switch pizza sizes between Medium &amp; Large, and add items directly to your order.
+          </p>
+        </div>
+
+        <div class="menu-controls">
+          <div class="menu-search-wrap">
+            <svg class="menu-search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <label for="menuSearchInput" class="sr-only">Search your favourite food</label>
+            <input
+              type="search"
+              id="menuSearchInput"
+              class="menu-search-input"
+              placeholder="Search your favourite food..."
+              autocomplete="off"
+            />
+            <button type="button" id="menuSearchClear" class="menu-search-clear" aria-label="Clear search" hidden>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </button>
+          </div>
+
+          <div class="menu-tabs-scroll" id="menuTabs" role="tablist" aria-label="Menu Categories"></div>
+        </div>
+
+        <div class="menu-meta-bar">
+          <h3 class="menu-active-heading" id="menuActiveHeading">All Categories</h3>
+          <span class="menu-count-pill" id="menuCountPill">75 Items</span>
+        </div>
+
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+
+        <div class="menu-empty" id="menuEmpty" hidden>
+          <p style="font-family: var(--font-heading); font-size: 1.3rem; color: var(--navy); margin: 0 0 0.5rem;">
+            No dishes matched your search
+          </p>
+          <p style="color: var(--text-muted); margin: 0 0 1.25rem;">
+            Try searching for "Dosa", "Paneer", "Pizza", "Maggi", or "Burger".
+          </p>
+          <button type="button" class="btn btn-gold" id="resetMenuBtn">Show Full Menu</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. OUR SPECIAL DISHES
+         ========================================================= -->
+    <section class="section section--gold-tint" id="specials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Signature Menu Picks</span>
+          <h2 class="section-title">Made to Satisfy Every Craving.</h2>
+          <div class="gold-rule"></div>
+          <p class="section-subtitle">
+            Six distinctive vegetarian dishes from our kitchen — from crispy South Indian classics to sizzling Chinese and D&amp;D Special Pizza.
+          </p>
+        </div>
+
+        <div class="specials-grid" id="specialsGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. WHY CHOOSE DESI & DELICIOUS (DARK NAVY SECTION)
+         ========================================================= -->
+    <section class="section section--navy" id="why-us">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">The D&amp;D Promise</span>
+          <h2 class="section-title">Good Food. Good Mood. Every Time.</h2>
+          <div class="gold-rule"></div>
+          <p class="section-subtitle">
+            Thoughtfully crafted pure vegetarian dishes across cuisines, served warm at our cafe or delivered to your doorstep.
+          </p>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <h3>100% Pure Vegetarian</h3>
+            <p>Delicious vegetarian food for everyone.</p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3>Variety of Cuisines</h3>
+            <p>Indian, Chinese, Continental and South Indian favourites.</p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            </div>
+            <h3>Something for Every Craving</h3>
+            <p>From breakfast to pizza, burgers and noodles.</p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+            </div>
+            <h3>Convenient Delivery</h3>
+            <p>Enjoy delicious food at home.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. FOOD GALLERY (MASONRY + LIGHTBOX)
+         ========================================================= -->
+    <section class="section section--cream" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Fresh From Our Kitchen</span>
+          <h2 class="section-title">Food Gallery</h2>
+          <div class="gold-rule"></div>
+          <p class="section-subtitle">
+            Click any dish photo to inspect it in full detail. Every photograph represents pure vegetarian food from our menu.
+          </p>
+        </div>
+
+        <div class="gallery-masonry" id="galleryMasonry"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. ORDERING & DELIVERY SECTION
+         ========================================================= -->
+    <section class="section section--warm" id="order">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Home Delivery Available</span>
+          <h2 class="section-title">Your Favourite Food Is Just a Call Away.</h2>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="order-grid">
+          <div class="order-info-card reveal">
+            <div class="free-delivery-banner">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+              FREE DELIVERY ON ORDERS ABOVE ₹150
+            </div>
+
+            <h3 style="font-family: var(--font-heading); font-size: 1.55rem; color: var(--navy); margin: 0 0 0.65rem;">
+              Call or WhatsApp Your Order
+            </h3>
+            <p style="color: var(--text-muted); margin: 0;">
+              Build your meal from our digital menu and send your exact order summary via WhatsApp, or call either of our delivery numbers directly between 10:00 AM and 11:00 PM.
+            </p>
+
+            <div class="phone-cards">
+              <a href="tel:9779873685" class="phone-card">
+                <div>
+                  <span style="display: block; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; color: var(--gold-deep);">Primary Line</span>
+                  <span class="phone-card-num">97798-73685</span>
+                </div>
+                <span class="btn btn-gold" style="padding: 0.45rem 0.9rem; font-size: 0.78rem;">Call Now</span>
+              </a>
+
+              <a href="tel:7087012344" class="phone-card">
+                <div>
+                  <span style="display: block; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; color: var(--gold-deep);">Delivery Line</span>
+                  <span class="phone-card-num">70870-12344</span>
+                </div>
+                <span class="btn btn-gold" style="padding: 0.45rem 0.9rem; font-size: 0.78rem;">Call Now</span>
+              </a>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+              <a href="tel:9779873685" class="btn btn-navy">Call Now</a>
+              <button type="button" class="btn btn-whatsapp" id="sectionWhatsappOrderBtn">WhatsApp to Order</button>
+              <a href="#menu" class="btn btn-outline-navy">Explore Menu</a>
+            </div>
+          </div>
+
+          <!-- Interactive Order Summary Box -->
+          <div class="order-summary-panel reveal">
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+              <h3 style="font-family: var(--font-heading); font-size: 1.35rem; color: var(--navy); margin: 0;">
+                Your Order Basket
+              </h3>
+              <button type="button" id="clearCartInlineBtn" style="background: none; border: none; color: var(--gold-deep); font-size: 0.8rem; font-weight: 600; cursor: pointer;" hidden>
+                Clear All
+              </button>
+            </div>
+
+            <div class="delivery-progress-box">
+              <p class="delivery-progress-text" id="inlineDeliveryText">
+                Add items worth ₹150+ to qualify for Free Home Delivery!
+              </p>
+              <div class="delivery-progress-track">
+                <div class="delivery-progress-fill" id="inlineDeliveryBar"></div>
+              </div>
+            </div>
+
+            <div class="cart-items-list" id="inlineCartList"></div>
+
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-top: 1.15rem; padding-top: 1rem; border-top: 1.5px solid var(--gold-soft);">
+              <span style="font-weight: 600; color: var(--navy);">Estimated Total</span>
+              <strong style="font-size: 1.35rem; color: var(--navy);" id="inlineCartTotal">₹0</strong>
+            </div>
+
+            <form class="dd-form" id="backendOrderForm" novalidate>
+              <div class="dd-form-row">
+                <input type="text" id="orderCustomerName" class="dd-input" placeholder="Your Full Name *" required minlength="2" aria-label="Your Full Name" />
+                <input type="tel" id="orderCustomerPhone" class="dd-input" placeholder="10-Digit Mobile *" required aria-label="Your Mobile Number" />
+              </div>
+              <input type="text" id="orderDeliveryAddress" class="dd-input" placeholder="Delivery Address / Hostel / Room (Law Gate, LPU)" aria-label="Delivery Address" />
+              <input type="text" id="orderNotes" class="dd-input" placeholder="Special instructions (optional)" aria-label="Special instructions" />
+              <div style="display: grid; grid-template-columns: 1fr; gap: 0.6rem;">
+                <button type="submit" class="btn btn-gold" id="submitBackendOrderBtn" style="width: 100%;">
+                  Confirm Order &amp; Get Receipt
+                </button>
+                <button type="button" class="btn btn-whatsapp" id="inlineWhatsappCheckout" style="width: 100%;">
+                  Send Order on WhatsApp
+                </button>
+              </div>
+            </form>
+
+            <div class="order-receipt-card" id="orderReceiptBox" hidden></div>
+            <p style="font-size: 0.74rem; color: var(--text-muted); margin: 0.65rem 0 0;">
+              Verified against our live menu pricing. After logging your receipt, please confirm via WhatsApp or call 97798-73685 / 70870-12344 for instant kitchen dispatch.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. LOCATION & RESTAURANT INFORMATION
+         ========================================================= -->
+    <section class="section section--cream" id="location">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Visit Our Cafe &amp; Restaurant</span>
+          <h2 class="section-title">Find Us &amp; Visit Us.</h2>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-card reveal">
+            <div class="location-row">
+              <div class="location-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h3>Restaurant Location</h3>
+                <p>
+                  Near Golden Gym,<br />
+                  Law Gate, LPU,<br />
+                  Phagwara, Punjab, India
+                </p>
+              </div>
+            </div>
+
+            <div class="location-row">
+              <div class="location-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <h3>Opening Hours</h3>
+                <p>10:00 AM – 11:00 PM (All Days)</p>
+              </div>
+            </div>
+
+            <div class="location-row">
+              <div class="location-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <h3>Contact Numbers</h3>
+                <p>
+                  <a href="tel:9779873685">97798-73685</a> &bull;
+                  <a href="tel:7087012344">70870-12344</a>
+                </p>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 0.25rem;">
+              <a href="https://www.google.com/maps/search/?api=1&query=Near+Golden+Gym+Law+Gate+LPU+Phagwara+Punjab+India" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+                Get Directions
+              </a>
+              <a href="tel:9779873685" class="btn btn-navy">Call Now</a>
+              <a href="https://wa.me/919779873685?text=Hello%20Desi%20%26%20Delicious!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                WhatsApp
+              </a>
+            </div>
+
+            <form class="dd-form" id="inquiryForm" novalidate>
+              <h3 style="font-family: var(--font-heading); font-size: 1.12rem; color: var(--navy); margin: 0;">Send Us a Quick Message</h3>
+              <div class="dd-form-row">
+                <input type="text" id="inqName" class="dd-input" placeholder="Your Name *" required aria-label="Inquiry Name" />
+                <input type="tel" id="inqPhone" class="dd-input" placeholder="Mobile Number *" required aria-label="Inquiry Phone" />
+              </div>
+              <textarea id="inqMessage" class="dd-textarea" placeholder="Ask about dine-in tables, group orders, or menu items *" required aria-label="Inquiry Message"></textarea>
+              <button type="submit" class="btn btn-navy" id="submitInquiryBtn" style="justify-self: start;">
+                Send Message
+              </button>
+              <p id="inquiryStatus" style="font-size: 0.82rem; font-weight: 600; margin: 0;" hidden></p>
+            </form>
+          </div>
+
+          <div class="map-frame-wrap reveal">
+            <iframe
+              title="Desi & Delicious Location Map – Law Gate, LPU, Phagwara"
+              src="https://maps.google.com/maps?q=Law+Gate+LPU+Phagwara+Punjab+India&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10. INSTAGRAM SECTION
+         ========================================================= -->
+    <section class="section section--gold-tint" id="instagram">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">@desindelicious1</span>
+          <h2 class="section-title">Follow the Deliciousness.</h2>
+          <div class="gold-rule"></div>
+          <p class="section-subtitle" style="margin-bottom: 1.5rem;">
+            Explore curated snapshots from our pure vegetarian kitchen and join us on Instagram for updates from Law Gate, Phagwara.
+          </p>
+          <a href="https://www.instagram.com/desindelicious1/" target="_blank" rel="noopener noreferrer" class="btn btn-navy">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5B91B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            Follow @desindelicious1
+          </a>
+        </div>
+
+        <div class="ig-grid reveal" id="igGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       11. FOOTER
+       ========================================================= -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-head">
+            <img src="assets/images/dd-logo.jpg" alt="Desi & Delicious Official D&D Logo" class="dd-logo-badge" width="68" height="68" loading="lazy" />
+            <div>
+              <h2 style="font-family: var(--font-heading); font-size: 1.4rem; color: var(--white); margin: 0;">Desi &amp; Delicious</h2>
+              <p class="script-accent" style="color: var(--gold-main); font-size: 1.15rem; margin: 0;">Desi Bhi, Delicious Bhi</p>
+            </div>
+          </div>
+          <p style="font-size: 0.88rem; margin: 0; max-width: 340px;">
+            D&amp;D Restaurant, Pizza &amp; Cafe — serving 100% Pure Vegetarian Indian, Chinese, Continental, South Indian, Pizzas, Burgers &amp; Cafe classics.
+          </p>
+          <span class="pure-veg-pill" style="align-self: flex-start; margin-top: 0.25rem;">
+            <span class="veg-symbol" aria-hidden="true"></span>
+            100% Pure Vegetarian
+          </span>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#cravings">Food Explorer</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#specials">Special Dishes</a></li>
+            <li><a href="#gallery">Food Gallery</a></li>
+            <li><a href="#order">Delivery &amp; Order</a></li>
+            <li><a href="#location">Location &amp; Hours</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Menu Categories</h3>
+          <ul class="footer-links" id="footerCategoryLinks"></ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Visit &amp; Contact</h3>
+          <ul class="footer-links">
+            <li>Near Golden Gym, Law Gate, LPU, Phagwara, Punjab, India</li>
+            <li>Hours: 10:00 AM – 11:00 PM</li>
+            <li><a href="tel:9779873685">Phone: 97798-73685</a></li>
+            <li><a href="tel:7087012344">Phone: 70870-12344</a></li>
+            <li>
+              <a href="https://www.instagram.com/desindelicious1/" target="_blank" rel="noopener noreferrer">
+                Instagram: @desindelicious1
+              </a>
+            </li>
+            <li>
+              <a href="admin.html" style="color: var(--gold-main); font-weight: 600;">
+                Admin Panel &rarr;
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Desi &amp; Delicious. All Rights Reserved.</span>
+        <span>Free Home Delivery on Orders Above ₹150</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       SLIDE-OVER CART DRAWER
+       ========================================================= -->
+  <div class="cart-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Order Cart" aria-hidden="true">
+    <div class="cart-drawer-header">
+      <div>
+        <h2 style="font-family: var(--font-heading); font-size: 1.35rem; margin: 0; color: var(--gold-main);">Your Order</h2>
+        <span style="font-size: 0.76rem; color: rgba(255,255,255,0.78);">100% Pure Vegetarian Kitchen</span>
+      </div>
+      <button type="button" class="hamburger-btn" id="cartCloseBtn" aria-label="Close order cart" style="background: rgba(255,255,255,0.12); color: var(--white); border-color: rgba(245,185,27,0.4);">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="cart-drawer-body">
+      <div class="delivery-progress-box">
+        <p class="delivery-progress-text" id="drawerDeliveryText">
+          Add items worth ₹150+ to qualify for Free Home Delivery!
+        </p>
+        <div class="delivery-progress-track">
+          <div class="delivery-progress-fill" id="drawerDeliveryBar"></div>
+        </div>
+      </div>
+      <div class="cart-items-list" id="drawerCartList" style="max-height: none;"></div>
+    </div>
+
+    <div class="cart-drawer-footer">
+      <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.5rem;">
+        <span style="font-weight: 600; color: var(--navy);">Subtotal</span>
+        <strong style="font-size: 1.3rem; color: var(--navy);" id="drawerCartTotal">₹0</strong>
+      </div>
+      <p style="font-size: 0.74rem; color: var(--text-muted); margin: 0 0 0.9rem;">
+        Clicking below opens WhatsApp with your itemized order summary for confirmation with our team.
+      </p>
+      <div style="display: grid; grid-template-columns: 1fr; gap: 0.55rem;">
+        <button type="button" class="btn btn-whatsapp" id="drawerWhatsappCheckout" style="width: 100%;">
+          Order via WhatsApp
+        </button>
+        <a href="tel:9779873685" class="btn btn-outline-navy" style="width: 100%;">
+          Call 97798-73685 to Order
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- =========================================================
+       GALLERY LIGHTBOX MODAL
+       ========================================================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Food Photo Preview" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+      <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+  </div>
+
+  <!-- =========================================================
+       FLOATING WHATSAPP & BACK TO TOP BUTTONS
+       ========================================================= -->
+  <div class="floating-actions">
+    <button type="button" class="fab-btn fab-top" id="backToTopBtn" aria-label="Back to top">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+    </button>
+
+    <button type="button" class="fab-btn fab-whatsapp" id="floatingWhatsappBtn" aria-label="Order via WhatsApp">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp Order</span>
+    </button>
+  </div>
+
+  <!-- Mobile Sticky Bottom Order Bar -->
+  <div class="mobile-sticky-bar" id="mobileStickyBar" aria-hidden="true">
+    <div style="display: flex; flex-direction: column; line-height: 1.15;">
+      <strong style="font-size: 0.86rem; color: var(--gold-main);" id="mobileBarSummary">0 items • ₹0</strong>
+      <span style="font-size: 0.7rem; color: rgba(255,255,255,0.8);" id="mobileBarDelivery">Free delivery above ₹150</span>
+    </div>
+    <button type="button" class="btn btn-gold" id="mobileBarBtn" style="padding: 0.48rem 1rem; font-size: 0.8rem;">
+      View Order
+    </button>
+  </div>
+
+  <div class="toast" id="toastNotification" role="status" aria-live="polite"></div>
+
+  <script defer src="js/menu-data.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

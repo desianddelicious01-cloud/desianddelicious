@@ -1,0 +1,4 @@
+server/admin-config.json
+*.tmp*
+.DS_Store
+Thumbs.db
